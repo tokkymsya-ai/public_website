@@ -5,7 +5,7 @@ description: "WMOC開催後に京都でトレイルOを一緒に楽しみまし�
 tags: ["Kyoto", "TrailO"]
 params:
   contact: ban.tsuyoshi.73v@gmail.com
-  website: https://www.orienteeringonline.net/CompetitionBasicInfo.aspx?CompetitionID=14590
+  website: https://japan-o-entry.com/event/view/2824
   document: /orienteering_in_japan/Kyoto_trailo_bulletin1_ja.pdf
   schedules:
     - start: 2027-05-29T11:00:00+09:00
