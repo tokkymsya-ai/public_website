@@ -47,65 +47,81 @@ For those who are unable to book accommodation near the competition venue, we wi
 {{< /button >}}
 
 
-## Official Bus Service (for Reservations Holders)
+## Official Bus Information
 
-The organisers plan to operate official buses connecting JR railway stations, accommodation areas, and the event venue.
+The WMG/WMOC2027 Kansai Orienteering competition will be held in Yabu City, Kami Town, and Kamikawa Town in Hyogo Prefecture, which will serve as the host city and towns.
 
-Due to the ongoing difficulty in securing bus drivers in Japan, the official bus service is available only to those who register in advance.
+As the competition venues and accommodation areas are spread over a wide region, the organiser will provide official bus services to connect these locations.
 
-Please register via IOF Eventor.
+As we have already provided an overview, we have now compiled detailed operational plans (routes, number of services, travel time, etc.) for each key railway station and accommodation site. For your reference, we have also included train timetables and a list of available accommodation.
 
-**Registration deadline:**
+Please refer to this information as you plan your trip.
 
-- **Sunday, February 28, 2027, 23:59 (JST)**
+### Registration
 
----
-**Official bus fares:**
+Due to the ongoing difficulty in securing bus drivers in Japan, use of the official bus service is limited to participants who register in advance via IOF Eventor.
 
-<div class="col-lg-6 col-sm-12">
+**Registration deadline:**  
+**Sunday, 28 February 2027, 23:59 (JST)**
 
-| Remark | Price |
-|---|---|
+### Official Bus Fares
+
+| Option | Price |
+| --- | ---: |
 | Full schedule | 15,000 JPY |
 | Sprint only (3 days) | 7,000 JPY |
 | Forest only (5 days) | 10,000 JPY |
 
-</div>
+### Boarding Points
 
-The official bus service originates at **JR Yoka Station and JR Kasumi Station**, with stops available along the way at roadside stations (*Michi-no-Eki*: Yoka Tajima-no-Kura, Hachikita, and Muraoka Farm Garden).
+The official bus service originates from:
 
-In addition, the **Hachikita accommodation area (Hachikita Tourism Association)** and **Hachi Kogen (Hachi Kogen Exchange Promotion Centre)** are designated as starting points for passengers staying in those areas. Buses will operate between these starting points and the event venue on event days.
+- **JR Yoka Station**
+- **JR Kasumi Station**
 
-Please note that the bus routes will differ depending on the day of the event.
+Stops are also available at the following roadside stations (*Michi-no-Eki*):
 
-The operating schedule (timetable) will be announced on the event website after the registration deadline, as it depends on the accommodation locations.
+- Yoka Tajima-no-Kura
+- Hachikita
+- Muraoka Farm Garden
 
-You may be assigned a specific bus to use based on your start time on the day of the event.
+For participants staying in the following accommodation areas, dedicated services will operate between the accommodation area and the event venue:
+
+- **Hachikita Accommodation Area (Hachikita Tourism Association)**
+- **Hachi Kogen (Hachi Kogen Exchange Promotion Centre)**
+
+Bus routes may vary depending on the competition day.
+
+The operating timetable will be announced after the registration deadline, as it will be adjusted according to participants' accommodation locations.
+
+Participants may be assigned to a specific bus service according to their start time on competition days.
+
+### Operational Notes
+
+The operational plans are based on the following:
+
+- Use of the official bus service is limited to those who have registered in advance.
+- On competition days, the first bus will be scheduled to arrive at the competition venue 60 to 90 minutes before the start of the race.
+- Buses will depart at their scheduled times.
+- If the number of participants on a designated bus exceeds its capacity, additional buses will be provided.
+
+Please note that the official bus schedules are subject to change.
 
 ---
-Official Bus Route<br>
+
+### Official Bus Route
+
 {{< fas file-pdf fa-2xl >}}
-{{< pdf-modal 
- file="/Transportation within the competition host region.pdf" 
-    title="Download" 
-    id="accommodation_information" 
+
+{{< pdf-modal
+    file="/Transportation within the competition host region.pdf"
+    title="Download"
+    id="official_bus_route"
 >}}
 
 ---
 
-The WMG/WMOC2027 Kansai Orienteering competition will be held in Yabu City, Kami Town, and Kamikawa Town in Hyogo Prefecture, which will serve as the host city and towns.
-As the competition venues and accommodation areas are spread over a wide region, the organiser will provide official bus services to connect these locations.
- 
-As we have already provided an overview, we have now compiled detailed operational plans (routes, number of services, travel time, etc.) for each key railway station and accommodation site. For your reference, we have also included train timetable and a list of available accommodation.
-Please refer to these information as you plan your trip.
- 
-The operational plans are based on the following:
-・    Use of the official bus service is limited to those who have registered in advance.
-Registration deadline : 28 February, 2027.
-・    On competition days, the first bus will be scheduled to arrive at the competition venue 60 to 90 minutes before the start of the race.
-・    Buses will depart at their scheduled times. If the number of participants on a designated bus exceeds its capacity, additional buses will be provided.
- 
-Please note that the official bus schedules are subject to change.
+## Accommodation and Transportation Summary by Area
 
 Accommodation and Transportation in Yabu City (Yoka and Hachi-Kogen)<br>
 {{< fas file-pdf fa-2xl >}}
