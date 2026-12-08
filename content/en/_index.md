@@ -38,7 +38,7 @@ content_blocks:
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
 {{< badge title="7 Dec. 2026" >}}
-* Accommodation and transportation information for each area is available on the [TRANSPORTATION](/travel/transportation).
+* Accommodation and Transportation Summary for each area is available on the [TRANSPORTATION](/travel/transportation).
 
 {{< badge title="7 Dec. 2026" >}}
 
