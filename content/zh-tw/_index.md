@@ -37,6 +37,10 @@ content_blocks:
 {{< accordion id="accordion-flush" class="accordion-flush" >}}
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
+{{< badge title="2026-12-29" >}}
+
+* [Bulletin1 Rev3 additional information](/competitions/bulletins)的補充資訊。
+
 {{< badge title="2026-12-07" >}}
 
 * 於「Orienteering in Japan」發布了[京都寶池 TrailO](/joint_events/orienteering_in_japan/event3)的活動資訊。

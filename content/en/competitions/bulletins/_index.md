@@ -19,6 +19,7 @@ content_blocks:
 |Documents|Publish||
 |--|--|--|
 |[Bulletin Ver1 rev 3](/bulletins/Bulletin1_3.pdf)|16 Aug. 2026|{{< pdf-modal file="/bulletins/Bulletin1_3.pdf" title="Open" id="bulletin1_3" >}}|
+|[Bulletin Ver1 rev 3 Additional information](/bulletins/Bulletin1_3_additional.pdf)|29 Dec. 2026|{{< pdf-modal file="/bulletins/Bulletin1_3_additional.pdf" title="Open" id="bulletin1_3_additional" >}}|
 |[Old map](/bulletins/WMOC2027_oldmap.pdf)|2 Feb. 2026|{{< pdf-modal file="/bulletins/WMOC2027_oldmap.pdf" title="Open" id="oldmap" >}}|
 |[Embargoed areas](/bulletins/embargoed_areas_en.pdf)|10 Nov. 2025|{{< pdf-modal file="/bulletins/embargoed_areas_en.pdf" title="Open" id="embargoedarea" >}}|
 

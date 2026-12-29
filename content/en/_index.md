@@ -37,7 +37,11 @@ content_blocks:
 {{< accordion id="accordion-flush" class="accordion-flush" >}}
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
-{{< badge title="2026-12-14" >}}
+{{< badge title="29 Dec. 2026" >}}
+
+* [Bulletin1 Rev3 additional information](/competitions/bulletins) has been published.
+
+{{< badge title="14 Dec. 2026" >}}
 * [Entry Guide](/get_started/entry/#entry-guide) and [Official Bus Information](/travel/transportation/#official-bus-information) have been updated.
 
 {{< badge title="7 Dec. 2026" >}}

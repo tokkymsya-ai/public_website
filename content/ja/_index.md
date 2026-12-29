@@ -37,6 +37,10 @@ content_blocks:
 {{< accordion id="accordion-flush" class="accordion-flush" >}}
 {{< accordion-item title="LATEST NEWS" show="true" >}}
 
+{{< badge title="2026-12-29" >}}
+
+* [要項1-3 追加情報](/competitions/bulletins)を掲載しました。
+
 {{< badge title="2026-12-22" >}}
 * [イベントセンター直行バスの運行について](/ja/travel/transportation)を公開しました。
 
